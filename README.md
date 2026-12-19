@@ -1,6 +1,6 @@
-# Hi, I'm Emil Hajiyev
+![Emil Hajiyev, full-stack developer](assets/header.svg)
 
-I'm a full-stack developer in Riga, Latvia. I build websites, web apps and automations for real organizations, from the database to the page people use. I have freelanced since 2023, work as an IT specialist at [Tusi Science Academy](https://tusiscienceacademy.az), and study Computer Systems at Riga Technical University.
+Hi, I'm a full-stack developer in Riga, Latvia. I build websites, web apps and automations for real organizations, from the database to the page people use. I have freelanced since 2023, work as an IT specialist at [Tusi Science Academy](https://tusiscienceacademy.az), and study Computer Systems at Riga Technical University.
 
 **[See my portfolio](https://emilhajiyev.nexutatech.com)**
 
