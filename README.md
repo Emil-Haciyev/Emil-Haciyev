@@ -17,6 +17,7 @@ Hi, I'm a full-stack developer in Riga, Latvia. I build websites, web apps and a
 - [Hondillo](https://t.me/hondillobot): a Telegram bot and Mini App for payment reminders
 - [Tusi Science Academy](https://tusiscienceacademy.az): the academy's website
 - [TSA Astronomy Camp](https://tsastronomycamp.com): a summer camp website
+- [NEXUTA TECH on Instagram](https://www.instagram.com/nexutatech/): animated posts and reels I produce with AI tools
 
 ## What I work with
 
